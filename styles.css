@@ -570,6 +570,8 @@ h1, h2, h3, h4, h5, h6 {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  transform: scale(1.08);
+  transform-origin: center;
 }
 
 .hero__visual-border {
@@ -645,16 +647,20 @@ h1, h2, h3, h4, h5, h6 {
 
 .problem__card {
   background: var(--color-dark-card);
+  padding: var(--space-xl);
+  border-radius: var(--radius-lg);
   border: 1px solid var(--color-dark-border);
-  border-radius: var(--radius-md);
-  padding: 2.2rem;
-  position: relative;
-  overflow: hidden;
   transition: all var(--transition-base);
-  will-change: transform;
+  height: 100%;
 }
 
 .problem__card:hover {
+  transform: translateY(-8px) scale(1.02);
+  border-color: var(--color-accent);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+.problem__card-header {
   border-color: var(--color-accent);
   transform: translateY(-8px) scale(1.02);
   box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3), 0 0 20px rgba(204, 184, 153, 0.1);
@@ -1039,8 +1045,6 @@ h1, h2, h3, h4, h5, h6 {
   color: var(--color-accent);
   margin-top: 0.15rem;
 }
-
-.diff-point__content {}
 
 .diff-point__title {
   font-family: var(--font-display);
@@ -1514,3 +1518,12 @@ h1, h2, h3, h4, h5, h6 {
   }
 }
 
+
+/* Cookie Banner Fix */
+.cookie-banner {
+  pointer-events: auto; /* Ensure it can be clicked */
+}
+
+body.cookie-active {
+  overflow: auto; /* Ensure body is never blocked */
+}
