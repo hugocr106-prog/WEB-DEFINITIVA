@@ -131,9 +131,23 @@
        1. HERO SECTION (Light)
        ============================================================ -->
   <section class="hero" id="hero">
-    <div class="hero__content">
+    <div class="hero__bg-video">
+      <video
+        class="hero__video"
+        id="hero-video"
+        autoplay
+        loop
+        muted
+        playsinline
+        preload="auto"
+        aria-label="Presentación Cinematográfica"
+      >
+        <source src="assets/img/hero-video.mp4" type="video/mp4" />
+      </video>
+      <div class="hero__overlay"></div>
+    </div>
 
-      <!-- Hero Text -->
+    <div class="container hero__container">
       <div class="hero__text">
         <p class="hero__tagline reveal-up">Estrategia · Diseño · Conversión</p>
 
@@ -153,24 +167,6 @@
           <a href="#problema" class="btn btn--outline">Ver servicios</a>
         </div>
       </div>
-
-    </div>
-
-    <!-- Hero Video — Full right panel -->
-    <div class="hero__visual" id="hero-visual">
-      <video
-        class="hero__video"
-        id="hero-video"
-        autoplay
-        loop
-        muted
-        playsinline
-        preload="auto"
-        aria-label="Presentación Cinematográfica"
-      >
-        <source src="assets/img/hero-video.mp4" type="video/mp4" />
-      </video>
-      <div class="hero__visual-border"></div>
     </div>
 
     <!-- Scroll indicator -->
