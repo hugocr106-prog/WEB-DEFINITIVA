@@ -679,14 +679,22 @@ function initPreloader() {
     }
   });
 
-  // 1. Reveal Text
+  // 1. Reveal Text with Typewriter Effect
+  tl.fromTo(".preloader__text", 
+    { text: "" },
+    {
+      text: "Marca la diferencia.",
+      duration: 1.5,
+      ease: "none",
+      delay: 0.5
+    }
+  );
+
   tl.to(".preloader__text", {
-    y: 0,
     autoAlpha: 1,
-    duration: 1.2,
-    ease: "expo.out",
-    delay: 0.5
-  });
+    duration: 0.5,
+    ease: "power2.out"
+  }, "<");
 
   // 2. Hide Text
   tl.to(".preloader__text", {
