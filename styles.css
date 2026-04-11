@@ -655,15 +655,9 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .problem__card:hover {
-  transform: translateY(-8px) scale(1.02);
+  transform: translateY(-4px) scale(1.02);
   border-color: var(--color-accent);
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
-}
-
-.problem__card-header {
-  border-color: var(--color-accent);
-  transform: translateY(-8px) scale(1.02);
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3), 0 0 20px rgba(204, 184, 153, 0.1);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
 }
 
 .problem__card:hover .problem__card-number {
@@ -1520,10 +1514,9 @@ h1, h2, h3, h4, h5, h6 {
 
 
 /* Cookie Banner Fix */
-.cookie-banner {
-  pointer-events: auto; /* Ensure it can be clicked */
-}
-
-body.cookie-active {
-  overflow: auto; /* Ensure body is never blocked */
+#cookie-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
 }
